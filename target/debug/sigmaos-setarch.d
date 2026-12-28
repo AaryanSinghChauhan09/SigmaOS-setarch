@@ -1,0 +1,1 @@
+/home/aaryansinghchauhan/sigmaos-work/SigmaOS-setarch/target/debug/sigmaos-setarch: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-setarch/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-setarch/src/main.rs

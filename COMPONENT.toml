@@ -1,0 +1,17 @@
+[component]
+name = "setarch"
+tier = 1
+stability = "beta"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "Change reported architecture and set personality flags: personality(2) domains, --list/--show decode, -R/-B/-I/-S/-T/-F/-Z/-L/-X/-3/--uname-2.6 flags, progname dispatch for symlink wrappers, /bin/sh fallback (util-linux setarch port)"
+upstream = ["util-linux"]
+
+[contract]
+provides = ["setarch", "sigmaos-setarch", "personality-flags"]
+depends_on = []
+
+[maturity]
+status = "Beta"
+test_evidence = "30 tests green; differential vs util-linux 2.41.3 setarch byte-identical stdout/stderr/rc across 90 invocations incl. archwrapper symlink modes"
+next_milestone = "none — flag-complete port"
