@@ -1,4 +1,4 @@
-# AGENTS.md — setarch
+# AGENTS.md — SigmaOS-setarch
 
 ## Build & Test
 

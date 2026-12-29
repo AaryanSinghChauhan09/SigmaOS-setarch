@@ -1,4 +1,4 @@
-# SigmaOS-setarch
+# SigmaOS-SigmaOS-setarch
 
 `setarch` — change the reported architecture and set personality flags.
 Faithful port of util-linux `setarch(8)` (v2.41.3 semantics).
