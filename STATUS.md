@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-SigmaOS-setarch
+# STATUS — SigmaOS-setarch
 
 - **Status**: Beta — implemented, oracle-verified.
 - **Reference**: util-linux `setarch(8)` v2.41.3.
