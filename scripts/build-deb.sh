@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: SigmaOS component: setarch — change reported architecture and set personality flags (util-linux port)
- SigmaOS component: setarch — change reported architecture and set personality flags (util-linux port)
+ SigmaOS component: SigmaOS component: setarch — change reported architecture and set personality flags (util-linux port)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
