@@ -1,6 +1,7 @@
 ## SigmaOS-setarch
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-setarch — Development Plan
 - [setarch_Wiki](setarch_Wiki.md) — SigmaOS-setarch Component Wiki
 
 ## Fleet
